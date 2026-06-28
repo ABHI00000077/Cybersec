@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  civic_shield:
+    build: .
+    ports:
+      - "8000:8000"
+      - "8501:8501"
+    volumes:
+      - .:/app

@@ -1,0 +1,8 @@
+{
+  "server_host": "0.0.0.0",
+  "api_port": 8000,
+  "dashboard_port": 8501,
+  "time_window": 10.0,
+  "syn_flood_threshold": 20,
+  "port_scan_threshold": 15
+}
